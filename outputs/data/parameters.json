@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "B": 0.5,
+    "theta": 45.0,
+    "speed": 1000000.0,
+    "cycles": 3.0,
+    "steps_per_cycle": 192,
+    "zero_field_duration": 1e-06
+  },
+  "fields_T": [
+    0.1,
+    0.5,
+    1,
+    2
+  ],
+  "angles_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "convergence_steps": [
+    12,
+    24,
+    48,
+    96,
+    192,
+    384
+  ]
+}

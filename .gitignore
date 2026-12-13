@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Security and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.zip
+*.tmp
+*.log
+
+# Personal academic documents
+*.docx
+*.pdf
